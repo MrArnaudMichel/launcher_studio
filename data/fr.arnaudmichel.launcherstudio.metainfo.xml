@@ -71,6 +71,19 @@
   </screenshots>
 
   <releases>
+    <release version="0.1.7" date="2026-12-16">
+      <url type="details">https://github.com/MrArnaudMichel/LauncherStudio/releases/tag/v0.1.7</url>
+        <description>
+          <p>Maintenance release: moved to the GNOME 51 platform and updated all dependencies</p>
+          <p xml:lang="fr">Version de maintenance : passage à la plateforme GNOME 51 et mise à jour de toutes les dépendances</p>
+          <ul>
+            <li>Built on the GNOME 51 runtime (GTK 4.24, libadwaita 1.10)</li>
+            <li xml:lang="fr">Construite sur le runtime GNOME 51 (GTK 4.24, libadwaita 1.10)</li>
+            <li>Updated Rust dependencies to their latest versions</li>
+            <li xml:lang="fr">Mise à jour des dépendances Rust vers leurs dernières versions</li>
+          </ul>
+        </description>
+    </release>
     <release version="0.1.6" date="2026-09-10">
       <url type="details">https://github.com/MrArnaudMichel/LauncherStudio/releases/tag/v0.1.6</url>
         <description>

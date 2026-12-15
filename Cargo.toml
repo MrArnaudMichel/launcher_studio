@@ -1,20 +1,20 @@
 [package]
 name = "launcher_studio"
-version = "0.1.6"
+version = "0.1.7"
 edition = "2024"
 description = "Launcher Studio: A GTK4 app for creating and managing .desktop files on Linux."
 license = "MIT"
 authors = ["Arnaud Michel <contact@arnaudmichel.fr>"]
 
 [dependencies]
-anyhow = "1.0.104"
-gtk4 = "0.11.4"
+anyhow = "1.0.105"
+gtk4 = "0.11.5"
 adw = { package = "libadwaita", version = "0.9.2", features = ["v1_6"] }
-gio = "0.22.9"
+gio = "0.22.11"
 directories = "6.0.0"
-open = "5.4.3"
+open = "5.4.5"
 reqwest = { version = "0.13.5", default-features = false, features = ["blocking", "json", "rustls"] }
-serde = { version = "1.0.229", features = ["derive"] }
+serde = { version = "1.0.230", features = ["derive"] }
 
 [package.metadata.deb]
 maintainer = "Arnaud Michel <contact@arnaudmichel.fr>"
